@@ -1,5 +1,7 @@
-ThisBuild / tlBaseVersion       := "0.5"
+ThisBuild / tlBaseVersion       := "0.6"
 ThisBuild / tlCiReleaseBranches := Seq("master")
+
+ThisBuild / lucumaSlackNotifyBranch := "master"
 
 Global / onChangedBuildSource  := ReloadOnSourceChanges
 ThisBuild / crossScalaVersions := Seq("3.10.1")
